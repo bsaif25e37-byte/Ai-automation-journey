@@ -1,4 +1,3 @@
-
 # AI Automation Journey
 
 A 14-day challenge. One day to strengthen Python, the next day to build an automation project.
@@ -10,6 +9,7 @@ Every project here is typed by hand, not copied. The goal is not just to finish 
 | Day | Project | What I Learned |
 | --- | --- | --- |
 | 01 | File Organizer | os, shutil, functions, moving files |
+| 02 | Expense Tracker | while loop, list, dictionary, file handling |
 
 ## Goal
 
