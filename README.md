@@ -10,6 +10,7 @@ Every project here is typed by hand, not copied. The goal is not just to finish 
 | --- | --- | --- |
 | 01 | File Organizer | os, shutil, functions, moving files |
 | 02 | Expense Tracker | while loop, list, dictionary, file handling |
+| 03 | Password Generator | random, string, nested loop |
 
 ## Goal
 
