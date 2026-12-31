@@ -13,6 +13,7 @@ Every project here is typed by hand, not copied. The goal is not just to finish 
 | 03 | Password Generator | random, string, nested loop |
 | 4 | To-Do List | while loop, menu system, reading and writing files |
 | 05 | Bulk File Renamer | os.listdir, enumerate, splitext, f-string, renaming files |
+| 06 | Weather App | requests, API, JSON, geocoding, f-string URL, nested dictionary |
 
 ## Goal
 
